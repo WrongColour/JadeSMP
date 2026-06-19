@@ -1,0 +1,13 @@
+name = "Jade SMP"
+author = "Charles K"
+version = "1.5"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "97cb9f7c0458cee86111b5be1fe1b912c72e36c2fd9a4b72ebe360a4a417aa5b"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.228"

@@ -1,0 +1,13 @@
+name = "Cosmos Infinia | Space Mod"
+filename = "cosmos_infinia-1.2.1.5-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cbff39591cab6b3a85b6592c48df817178d98eb0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7796070
+project-id = 1154107

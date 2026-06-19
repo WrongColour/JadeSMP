@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"artifacts:flippers"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"hexerei:sage_seed"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aeronautics:aviators_goggles"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:cogwheel"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

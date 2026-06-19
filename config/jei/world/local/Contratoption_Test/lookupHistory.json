@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"createfood:pasta_plate_beef_meatballs_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"patchouli:guide_book","components":{"patchouli:book":"simplyswords:runic_grimoire"}},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

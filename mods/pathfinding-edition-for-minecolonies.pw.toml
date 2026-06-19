@@ -1,0 +1,13 @@
+name = "Pathfinding Edition For MineColonies"
+filename = "colonypathingedition-1.21.1-1.0.5-ALPHA-8.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5300f1dca5edc3fba8df0a2fd8b9e9ba252ddecf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8027553
+project-id = 1278014

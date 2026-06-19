@@ -1,0 +1,11 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"minecraft:arrow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:iron_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:oak_slab"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:bread"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create:crafting/logistics/package_frogport","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"evenbetternether:stone_speleothem"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"domum_ornamentum:one_crossed_lr"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"domum_ornamentum:side_framed"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

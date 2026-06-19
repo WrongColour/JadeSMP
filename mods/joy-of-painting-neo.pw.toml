@@ -1,0 +1,13 @@
+name = "Joy of Painting Neo"
+filename = "xercapaint-1.21.1-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "66672f5ba6454d2c22df98f25f996f02b14b589a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7670169
+project-id = 1442522
